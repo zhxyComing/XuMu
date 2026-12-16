@@ -1,115 +1,54 @@
-<p align="center"><img src="assets/icon.png" width="112" alt="续幕应用图标"></p>
+[![续幕 Xumu · 把 PC 游戏装进口袋。在 Android 上玩 AVG 和 PC 游戏，支持 ONS、KRKR 和 PC 引擎，内置 AI 翻译。](assets/guide-018/xumu.jpg)](https://dixonmxl.com/xumu/)
 
-# 续幕 Xumu
+<p align="center">
+  <a href="https://github.com/zhxyComing/XuMu/releases/tag/v0.1.8"><strong>下载 0.1.8</strong></a>　·　
+  <a href="https://dixonmxl.com/xumu/">官方网站</a>　·　
+  <a href="assets/guide-018/xumu.mp4">30 秒宣传片</a>　·　
+  <a href="https://dixonmxl.com/xumu/guide/index.html">使用指南</a>　·　
+  <a href="CHANGELOG.md">更新记录</a>
+</p>
 
-在 Android 上玩 AVG 和 PC 游戏。
+## 运行第一款游戏
 
-续幕是一款 Android 本地游戏运行与管理应用，支持 ONS、KRKR 与 PC 引擎，将游戏管理、画面增强和游玩工具带到手机上。
+**续幕 Xumu** 支持 Android 10 及以上的 ARM64 设备。可以导入自己准备的 ONS、KRKR 和 PC 游戏，也可以从 Steam 空间安装已购游戏。
 
-[官方网站](https://dixonmxl.com/xumu/) · [下载正式版](https://github.com/zhxyComing/XuMu/releases/tag/v0.1.8) · [在线使用指南](https://dixonmxl.com/xumu/guide/index.html) · [版本更新记录](CHANGELOG.md)
+1. 在 [GitHub Releases](https://github.com/zhxyComing/XuMu/releases/tag/v0.1.8) 的 Assets 中下载 `Xumu-0.1.8-release.apk`（189.53 MiB），或从[官网下载](https://dixonmxl.com/xumu/download.html)。
+2. 安装后，点游戏库底部的 **＋**，选择「导入单个游戏」并打开完整游戏目录。已有 Steam 游戏可从右上角的手柄图标进入 [Steam 空间](https://dixonmxl.com/xumu/guide/steam.html)。
+3. 核对[运行方式](https://dixonmxl.com/xumu/guide/choose-engine.html)，点「开始游戏」。首次运行 PC 游戏时，按提示准备组件。
 
-## 界面预览
+已有旧版？先[导出重要存档](https://dixonmxl.com/xumu/guide/create-backup.html)，再到「我的 → 关于续幕 → 检查更新」。主机模式从「设置」进入。
 
-### 常规模式
+[![游戏库 · 选择游戏来源、继续上次游玩、按发行版选封面](assets/guide-018/library.jpg)](https://dixonmxl.com/xumu/guide/covers.html)
 
-<p align="center"><a href="assets/screenshots/normal-home.jpg"><img src="assets/screenshots/normal-home.jpg" width="280" alt="常规模式首页"></a></p>
+[快速开始](https://dixonmxl.com/xumu/guide/first-game.html) · [压缩包与分卷](https://dixonmxl.com/xumu/guide/archives.html) · [批量导入](https://dixonmxl.com/xumu/guide/batch-import.html) · [局域网快传](https://dixonmxl.com/xumu/guide/lan-transfer.html) · [作品资料与封面](https://dixonmxl.com/xumu/guide/covers.html)
 
-查看最近游玩、游戏库与添加游戏入口。
+## 一边读原文，一边看译文
 
-### 主机模式
+在侧栏对照原文与译文，或把翻译悬浮窗拖到不挡画面的位置。漏看了上一句，打开字幕历史就能回看和复制。
 
-<p align="center"><a href="assets/screenshots/console-home.jpg"><img src="assets/screenshots/console-home.jpg" width="840" alt="主机模式首页"></a></p>
+[![小米实机画面 · 在游戏右侧逐句对照日文和中文](assets/guide-018/translation.jpg)](https://dixonmxl.com/xumu/guide/translation.html)
 
-横屏浏览本地游戏、收藏与游戏单，支持手柄导航。
+- **翻译**　[下载本地模型](https://dixonmxl.com/xumu/guide/local-translation.html)后可离线日译中，也能[配置云端服务](https://dixonmxl.com/xumu/guide/translation.html)。部分 ONS、KRKR 游戏支持[预翻译](https://dixonmxl.com/xumu/guide/pretranslation.html)。
+- **画面**　在支持的游戏中使用 [AI 2× 超分和智能插帧](https://dixonmxl.com/xumu/guide/display.html)，可按游戏分别替换 [PC 字体](https://dixonmxl.com/xumu/guide/pc-fonts.html)和 [ONS、KRKR 字体](https://dixonmxl.com/xumu/guide/fonts.html)。
 
-## 主要功能
+## 触屏、键鼠、手柄，随你切换
 
-### AVG 体验
+[![实机动图 · 用虚拟摇杆移动，按键跳跃](assets/guide-018/play.gif)](https://dixonmxl.com/xumu/guide/input.html)
 
-- **多引擎支持**：按游戏选择 ONS、KRKR 或 PC 运行方式。
-- **画面增强**：在支持的游戏中使用超分辨率和智能插帧。
-- **字幕与 AI 翻译**：回看和复制对白，支持配置云端翻译或下载模型离线日译中；ONS／KRKR 支持可靠对白的翻译预取，减少逐句等待。
-- **游戏控制台**：管理操作方式、显示、字幕与常用工具。
-- **存档与备份**：保存游戏进度，备份支持范围内的存档、设置与游戏记录。
+- **操作**　用触屏和手势鼠标操作菜单，给常玩的游戏[排一套键盘](https://dixonmxl.com/xumu/guide/keyboard.html)。也可接入实体手柄，在[主机模式](https://dixonmxl.com/xumu/guide/interface.html)横屏浏览。
+- **运行**　新游戏推荐 [Wine 11](https://dixonmxl.com/xumu/guide/wine.html)。遇到兼容问题可用[智能试运行](https://dixonmxl.com/xumu/guide/smart-trial.html)，实际操作后再保存方案。
+- **工具**　[ISO 安装与换盘](https://dixonmxl.com/xumu/guide/iso.html) · [运行工具](https://dixonmxl.com/xumu/guide/pc-tools.html) · [修改器](https://dixonmxl.com/xumu/guide/trainer.html) · [双栏文件管理](https://dixonmxl.com/xumu/guide/file-manager.html)
 
-### 画面增强与 AI 翻译
+## Steam 空间
 
-<p align="center"><a href="assets/screenshots/display-enhancement.jpg"><img src="assets/screenshots/display-enhancement.jpg" width="840" alt="PC 控制中心的超分与智能插帧入口"></a></p>
+[![Steam 空间 · 商店评测、游戏启动和云存档状态](assets/guide-018/steam.jpg)](https://dixonmxl.com/xumu/guide/steam.html)
 
-在游戏控制中心调整支持的画面增强功能。
+查看[玩家评测](https://dixonmxl.com/xumu/guide/steam-store.html)，下载游戏，参考[共享运行配置](https://dixonmxl.com/xumu/guide/steam-run.html)。在游戏详情的「游戏选项 → 文件管理」里，可以打开[游戏目录、存档与 Wine 环境](https://dixonmxl.com/xumu/guide/steam-files.html)。
 
-<p align="center"><a href="assets/screenshots/ai-translation.jpg"><img src="assets/screenshots/ai-translation.jpg" width="840" alt="游戏内查看原文与 AI 译文"></a></p>
+换设备前先[确认云存档已同步](https://dixonmxl.com/xumu/guide/steam-cloud.html)。连接中断时，打开「Steam 准备」点[重试连接](https://dixonmxl.com/xumu/guide/steam-recovery.html)。
 
-查看原文与译文，并按需复制文字。
+## 使用与反馈
 
-### PC 游戏
-
-- **PC 游戏运行**：运行具备有效启动入口的本地 PC 游戏，不限于 AVG。
-- **运行组件与驱动**：按设备与游戏需要选择适用组件。
-- **键位适配**：调整触屏、键鼠快捷键与手柄映射。
-- **修改器接入**：接入自行准备且版本匹配的部分风灵月影修改器。
-- **文件管理与性能监测**：双栏复制、整理和导出文件，查看运行情况。
-- **PC 操作与光盘**：支持手势鼠标、自定义游戏键盘、逐游戏环境变量、ISO 安装和多盘切换。
-- **Steam Beta**：支持下载、管理和游玩 Steam AVG 游戏，以及云存档、成就和好友资料查看；测试阶段不保证稳定性。
-
-### 修改器与虚拟手柄
-
-<p align="center"><a href="assets/screenshots/trainer.jpg"><img src="assets/screenshots/trainer.jpg" width="840" alt="游戏内修改器的修改项目页面"></a></p>
-
-查看支持的修改项目；具体可用项目取决于游戏和修改器版本。
-
-<p align="center"><a href="assets/screenshots/gamepad-normal.jpg"><img src="assets/screenshots/gamepad-normal.jpg" width="840" alt="虚拟手柄常规布局"></a></p>
-
-常规布局在游戏画面上提供方向、摇杆与操作按键。
-
-<p align="center"><a href="assets/screenshots/gamepad-sidebar.jpg"><img src="assets/screenshots/gamepad-sidebar.jpg" width="840" alt="虚拟手柄侧边布局"></a></p>
-
-侧边布局将按键放在两侧，保留中间游戏区域。
-
-### 游戏管理
-
-- 文件夹、ZIP、RAR、7z、常见分卷压缩包与批量导入。
-- 安卓设备间局域网快传，支持配对、后台传输和暂停续传。
-- 封面、收藏、搜索、游戏单与最近游玩。
-- 触屏操作、虚拟按键与外接手柄。
-- 游戏截图查看、管理与导出。
-- 游玩记录和存储管理。
-
-## 下载与安装
-
-当前正式版为 **0.1.8**，要求 **Android 10 或更高版本、ARM64 设备**。
-
-1. 打开 [0.1.8 发布页](https://github.com/zhxyComing/XuMu/releases/tag/v0.1.8)。
-2. 在 **Assets** 中下载 `Xumu-0.1.8-release.apk`。
-3. 在 Android 设备上打开安装包，按系统提示安装。
-4. 准备完整游戏文件，按照 [快速开始](https://dixonmxl.com/xumu/guide/first-game.html) 添加第一款游戏。
-
-安装包189.53 MiB，提供[官网下载](https://dixonmxl.com/xumu/download.html)和 GitHub Releases 下载。更新安装前请保留重要备份。
-
-已安装续幕的用户，可在 **我的 → 关于续幕 → 检查更新** 中下载新版本；主机模式入口为 **设置 → 关于续幕 → 检查更新**。
-
-## 使用指南
-
-- [运行第一款游戏](https://dixonmxl.com/xumu/guide/first-game.html)
-- [选择导入方式](https://dixonmxl.com/xumu/guide/import-method.html)
-- [运行方式怎么选](https://dixonmxl.com/xumu/guide/choose-engine.html)
-- [字幕与 AI 翻译](https://dixonmxl.com/xumu/guide/translation.html)
-- [创建与导出备份](https://dixonmxl.com/xumu/guide/create-backup.html)
-- [兼容性与问题排查](https://dixonmxl.com/xumu/guide/compatibility.html)
-- [完整指南目录](https://dixonmxl.com/xumu/guide/index.html)
-
-也可以阅读排版完整的 [官网使用指南](https://dixonmxl.com/xumu/guide/index.html)。指南对应正式版 0.1.2。
-
-## 使用说明
-
-- 游戏文件和修改器需自行合法准备，续幕不提供第三方游戏资源。
-- 兼容性与功能支持因游戏、运行方式及设备而异，不保证所有游戏都能完整运行。
-- 云端 AI 翻译需自行配置服务，费用和文本处理规则以所选服务商为准；本地翻译下载模型后可离线日译中。部分游戏文字可能无法读取。
-- 普通备份不包含游戏本体和完整运行环境，PC 存档需确认保存位置。
-- 修改器需匹配游戏版本；使用前先备份重要进度。
-
-## 问题反馈
-
-在应用内打开 **设置 → 关于 → 反馈**。建议提供应用版本、设备型号、游戏名称与版本、运行方式、复现步骤和错误提示。
-
-请勿在反馈中填写 API Key、账号密码或不必要的个人信息。详细操作见 [收集诊断与提交反馈](https://dixonmxl.com/xumu/guide/diagnostics.html)。
+- 游戏和修改器需自行合法准备。兼容性取决于设备、游戏和运行方式。部分文字无法提取，云端翻译的费用及数据处理方式以服务商为准。
+- 普通备份不含游戏本体和完整运行环境。PC 存档请先[确认备份范围](https://dixonmxl.com/xumu/guide/backup-scope.html)。
+- 遇到问题可先看[兼容与排查](https://dixonmxl.com/xumu/guide/compatibility.html)，再[提交反馈](https://dixonmxl.com/xumu/feedback.html)。请附设备、版本、游戏名称、复现步骤和错误提示，隐去账号、密码、验证码和 API Key。
