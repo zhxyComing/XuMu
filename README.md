@@ -1,7 +1,7 @@
-[![续幕 Xumu · 把 PC 游戏装进口袋。在 Android 上玩 AVG 和 PC 游戏，支持 ONS、KRKR 和 PC 引擎，内置 AI 翻译。](assets/guide-018/xumu.jpg)](https://dixonmxl.com/xumu/)
+[![续幕 Xumu · 把 PC 游戏装进口袋。在 Android 上玩 AVG 和 PC 游戏，支持 ONS、KRKR、TY 和 PC 引擎，内置 AI 翻译。](assets/guide-018/xumu.jpg)](https://dixonmxl.com/xumu/)
 
 <p align="center">
-  <a href="https://github.com/zhxyComing/XuMu/releases/tag/v0.1.8"><strong>下载 0.1.8</strong></a>　·　
+  <a href="https://github.com/zhxyComing/XuMu/releases/tag/v0.1.9"><strong>下载 0.1.9</strong></a>　·　
   <a href="https://dixonmxl.com/xumu/">官方网站</a>　·　
   <a href="assets/guide-018/xumu.mp4">30 秒宣传片</a>　·　
   <a href="https://dixonmxl.com/xumu/guide/index.html">使用指南</a>　·　
@@ -10,10 +10,10 @@
 
 ## 运行第一款游戏
 
-**续幕 Xumu** 支持 Android 10 及以上的 ARM64 设备。可以导入自己准备的 ONS、KRKR 和 PC 游戏，也可以从 Steam 空间安装已购游戏。
+**续幕 Xumu** 支持 Android 10 及以上的 ARM64 设备。可以导入自己准备的 ONS、KRKR、TY 和 PC 游戏，也可以从 Steam 空间安装已购游戏。
 
-1. 在 [GitHub Releases](https://github.com/zhxyComing/XuMu/releases/tag/v0.1.8) 的 Assets 中下载 `Xumu-0.1.8-release.apk`（189.53 MiB），或从[官网下载](https://dixonmxl.com/xumu/download.html)。
-2. 安装后，点游戏库底部的 **＋**，选择「导入单个游戏」并打开完整游戏目录。已有 Steam 游戏可从右上角的手柄图标进入 [Steam 空间](https://dixonmxl.com/xumu/guide/steam.html)。
+1. 在 [GitHub Releases](https://github.com/zhxyComing/XuMu/releases/tag/v0.1.9) 的 Assets 中下载 `Xumu-0.1.9-release.apk`（190.05 MiB），或从[官网下载](https://dixonmxl.com/xumu/download.html)。
+2. 安装后，点游戏库底部的 **＋**，选择「文件夹」并打开完整的 AVG 或 TY 游戏目录，PC 游戏可选「启动文件」。已有 Steam 游戏可从右上角的手柄图标进入 [Steam 空间](https://dixonmxl.com/xumu/guide/steam.html)。
 3. 核对[运行方式](https://dixonmxl.com/xumu/guide/choose-engine.html)，点「开始游戏」。首次运行 PC 游戏时，按提示准备组件。
 
 已有旧版？先[导出重要存档](https://dixonmxl.com/xumu/guide/create-backup.html)，再到「我的 → 关于续幕 → 检查更新」。主机模式从「设置」进入。
