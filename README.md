@@ -1,7 +1,7 @@
 [![续幕 Xumu · 把 PC 游戏装进口袋。在 Android 上畅玩 PC 游戏与 AVG 视觉小说。从选购到续玩，尽享完整的 Steam 体验。](assets/guide-019/xumu.jpg)](https://dixonmxl.com/xumu/)
 
 <p align="center">
-  <a href="https://github.com/zhxyComing/XuMu/releases/tag/v0.2.0"><strong>下载 0.2.0</strong></a>　·　
+  <a href="https://github.com/zhxyComing/XuMu/releases/tag/v0.2.1"><strong>下载 0.2.1</strong></a>　·　
   <a href="https://dixonmxl.com/xumu/">官方网站</a>　·　
   <a href="assets/guide-018/xumu.mp4">30 秒宣传片</a>　·　
   <a href="#随时随地畅玩所爱">快速开始</a>　·　
@@ -80,8 +80,8 @@
 
 ## 随时随地，畅玩所爱。
 
-1. 在 [GitHub Releases](https://github.com/zhxyComing/XuMu/releases/tag/v0.2.0) 的 Assets 中下载 `Xumu-0.2.0-release.apk`（186.00 MiB），或从[官网下载](https://dixonmxl.com/xumu/download.html)。
-2. 安装后，点游戏库底部的 **＋**，选择「文件夹」并打开完整的 AVG 或 TY 游戏目录，PC 游戏可选「启动文件」。也可以点右上角的手柄图标，进入[掌上 Steam](https://dixonmxl.com/xumu/guide/steam.html)。
+1. 在 [GitHub Releases](https://github.com/zhxyComing/XuMu/releases/tag/v0.2.1) 的 Assets 中下载 `Xumu-0.2.1-release.apk`（186.43 MiB），或从[官网下载](https://dixonmxl.com/xumu/download.html)。
+2. 安装后，点游戏库底部的 **＋**，选择「文件夹」并打开完整的 AVG 或 TY 游戏目录，PC 游戏可选「启动文件」。也可以点右上角的 Steam 图标，进入[掌上 Steam](https://dixonmxl.com/xumu/guide/steam.html)。
 3. 核对[运行方式](https://dixonmxl.com/xumu/guide/choose-engine.html)，点「开始游戏」。首次运行 PC 游戏时，按提示准备组件。
 
 已有旧版？先导出重要存档，再到「我的 → 关于续幕 → 检查更新」。
